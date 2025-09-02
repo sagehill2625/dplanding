@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DecideProp – Under Construction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/theme.css" />
+</head>
+<body class="bg-base-100 text-base-content min-h-screen flex flex-col">
+    <!-- Simple Navbar (Static) -->
+    <div class="fixed top-0 left-0 w-full z-40 navbar bg-base-100 shadow-sm px-6">
+        <div class="flex-1">
+            <a class="flex items-center gap-2 text-2xl font-bold text-primary">
+                <img src="assets/symbol.png" alt="logo" class="w-20 h-20" />
+                Decide Props
+            </a>
+        </div>
+        <div class="flex-none">
+            <a href="signup.html" class="btn btn-sm btn-primary">Get Notified</a>
+        </div>
+    </div>
+
+    <main class="flex-1 flex items-center justify-center px-4 pt-32 pb-24">
+        <section class="w-full max-w-5xl">
+            <!-- Hero / Glass Card -->
+            <div class="relative rounded-3xl overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/5 to-base-200"></div>
+                <div class="relative z-10 grid lg:grid-cols-2 gap-8 p-8 lg:p-12 backdrop-blur-md bg-base-100/60 rounded-3xl shadow-2xl border border-base-200">
+                    <!-- Left: Copy -->
+                    <div class="flex flex-col justify-center gap-6">
+                        <span class="inline-flex items-center gap-2 text-sm font-semibold text-primary">
+                            <span class="loading loading-dots loading-md"></span>
+                            Under Construction
+                        </span>
+                        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+                            DecideProp is getting ready to launch
+                        </h1>
+                        <p class="text-base md:text-lg opacity-80 leading-relaxed">
+                            DecideProp helps traders quickly compare funding prop firms, track cashback, and find the best deals.
+                            Filter by account size, platform, rules, and instantly discover the right fit with clean comparisons and smart suggestions.
+                        </p>
+                        <ul class="list-disc ml-5 space-y-2 opacity-90">
+                            <li>Compare top firms with transparent rules</li>
+                            <li>Cashback tracking and quick claims</li>
+                            <li>Real-time deals and promo codes</li>
+                            <li>Optional AI recommendations tailored to your style</li>
+                        </ul>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                            <a href="signup.html" class="btn btn-primary gap-2">🚀 Get notified at launch</a>
+                            <a href="index.html" class="btn btn-outline">Back to Home</a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Illustration -->
+                    <div class="relative">
+                        <div class="absolute -top-8 -right-8 w-48 h-48 rounded-full bg-primary/20 blur-2xl"></div>
+                        <div class="absolute -bottom-10 -left-10 w-56 h-56 rounded-full bg-accent/20 blur-2xl"></div>
+                        <div class="relative card bg-base-200/70 border border-base-300 shadow-xl rounded-2xl p-6">
+                            <div class="flex items-center justify-between">
+                                <div class="font-semibold">Build Progress</div>
+                                <div class="badge badge-primary badge-outline">Beta</div>
+                            </div>
+                            <div class="mt-4 space-y-4">
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1"><span>Dashboard UI</span><span>80%</span></div>
+                                    <progress class="progress progress-primary w-full" value="80" max="100"></progress>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1"><span>Cashback System</span><span>60%</span></div>
+                                    <progress class="progress progress-accent w-full" value="60" max="100"></progress>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-sm mb-1"><span>Firm Database</span><span>45%</span></div>
+                                    <progress class="progress progress-warning w-full" value="45" max="100"></progress>
+                                </div>
+                            </div>
+                            <div class="mt-6 p-4 rounded-xl bg-base-100/70 border border-base-300 flex items-center gap-3">
+                                <span class="text-2xl">💡</span>
+                                <p class="text-sm opacity-80">We’re polishing the experience. Your feedback will shape the launch.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer CTA -->
+            <div class="text-center mt-10">
+                <p class="opacity-70">Have ideas or want early access?</p>
+                <a href="mailto:sage@decideprop.com" class="link link-primary">Contact the team</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="py-6 text-center text-sm opacity-70">
+        © <span id="year"></span> DecideProp. All rights reserved.
+    </footer>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html> 
